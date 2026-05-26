@@ -1,59 +1,213 @@
+
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-<meta name="google-site-verification" content="F32kHv2Z2l7Pnp-skgjTn2vjXGDJt_lT8uMiMQZFTP0" />
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>강서 셔츠룸 꿀팁 | 강서 셔츠룸</title>
-    <meta name="description" content="강서 셔츠룸 꿀팁을 한곳에 모았습니다. 강서 셔츠룸 가성비 좋은 곳 추천, 예약 팁, 안전 이용법, 사기 방지 정보를 제공합니다. 문의 010-6279-0862">
-    <meta name="keywords" content="강서 셔츠룸 꿀팁, 강서 셔츠룸 가성비 좋은 곳 추천, 강서구 셔츠룸 예약 꿀팁, 강서 셔츠룸 안전하게 이용하는 법, 강서 셔츠룸 사기 방지 팁, 강서 셔츠룸 최저가 업소 찾기, 강서 셔츠룸 메뉴별 가격 비교, 강서 셔츠룸 후기 모음, 강서 셔츠룸 숨은 명소 추천, 강서 셔츠룸 이용 시 주의사항, 강서 셔츠룸 평점 높은 순위">
-    <link rel="canonical" href="https://www.example.com/">
-    <meta property="og:title" content="강서 셔츠룸 꿀팁 | 강서 셔츠룸">
-    <meta property="og:description" content="강서 셔츠룸 꿀팁을 한곳에 모았습니다. 강서 셔츠룸 가성비 좋은 곳 추천, 예약 팁, 안전 이용법, 사기 방지 정보를 제공합니다. 문의 010-6279-0862">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://www.example.com/">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="강서 셔츠룸 꿀팁 | 강서 셔츠룸">
-    <meta name="twitter:description" content="강서 셔츠룸 꿀팁을 한곳에 모았습니다. 강서 셔츠룸 가성비 좋은 곳 추천, 예약 팁, 안전 이용법, 사기 방지 정보를 제공합니다. 문의 010-6279-0862">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>비주류 문화 지식 저널 및 아카이브</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --cream-bg: #fdfdfa;
+      --charcoal-fg: #1c1a17;
+      --gold-accent: #c29d6d;
+      --hairline-color: #e6e3db;
+      --serif-font: 'Nanum Myeongjo', serif;
+      --sans-font: 'Outfit', sans-serif;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background-color: var(--cream-bg);
+      color: var(--charcoal-fg);
+      font-family: var(--sans-font);
+      line-height: 1.8;
+      padding: 0 40px;
+    }
+    .wrapper {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 80px 0;
+    }
+    header {
+      border-bottom: 1px solid var(--hairline-color);
+      padding-bottom: 32px;
+      margin-bottom: 60px;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+    .brand {
+      font-family: var(--serif-font);
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--charcoal-fg);
+      text-decoration: none;
+      letter-spacing: 0.05em;
+    }
+    nav { display: flex; gap: 32px; }
+    nav a {
+      color: var(--charcoal-fg);
+      text-decoration: none;
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      transition: color 0.3s ease;
+    }
+    nav a:hover { color: var(--gold-accent); }
+    main { padding-bottom: 80px; }
+    .kicker {
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      color: var(--gold-accent);
+      margin-bottom: 24px;
+    }
+    h1 {
+      font-family: var(--serif-font);
+      font-size: 2.5rem;
+      font-weight: 700;
+      line-height: 1.35;
+      letter-spacing: -0.02em;
+      color: var(--charcoal-fg);
+      margin-bottom: 40px;
+    }
+    .story-body {
+      font-family: var(--serif-font);
+      font-size: 1.15rem;
+      color: var(--charcoal-fg);
+      font-weight: 400;
+      text-align: justify;
+      margin-bottom: 60px;
+    }
+    .story-body p { margin-bottom: 24px; text-indent: 12px; }
+    .juice-link {
+      color: var(--gold-accent);
+      text-decoration: none;
+      border-bottom: 1px solid var(--gold-accent);
+      font-weight: 700;
+      transition: all 0.3s ease;
+    }
+    .juice-link:hover {
+      color: var(--charcoal-fg);
+      border-bottom-color: var(--charcoal-fg);
+    }
+    .editorials {
+      border-top: 1px solid var(--hairline-color);
+      padding-top: 60px;
+    }
+    .editorial-label {
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: var(--gold-accent);
+      margin-bottom: 40px;
+    }
+    .editorial-flow {
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+    }
+    .editorial-block {
+      text-decoration: none;
+      color: var(--charcoal-fg);
+      display: block;
+      border-bottom: 1px solid var(--hairline-color);
+      padding-bottom: 30px;
+    }
+    .editorial-block:hover h3 { color: var(--gold-accent); }
+    .editorial-block h3 {
+      font-family: var(--serif-font);
+      font-size: 1.4rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+      transition: color 0.3s ease;
+    }
+    .editorial-block p {
+      font-size: 0.95rem;
+      color: #555555;
+      font-weight: 300;
+    }
+    footer {
+      border-top: 1px solid var(--hairline-color);
+      padding-top: 40px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.75rem;
+      letter-spacing: 0.1em;
+      color: #888888;
+    }
+    footer a { color: #888888; text-decoration: none; }
+    footer a:hover { color: var(--gold-accent); }
+    @media(max-width: 768px) {
+      header { flex-direction: column; gap: 16px; }
+      h1 { font-size: 2rem; }
+      .story-body { font-size: 1.05rem; }
+    }
+  </style>
 </head>
 <body>
-    <h1>강서 셔츠룸 꿀팁 완전 정복</h1>
-    <p>
-<!-- SEO: 추천 관련 사이트 (5 in-content cards) -->
-<section class="recommendations" aria-label="추천 관련 사이트" style="padding:50px 0">
-  <div style="max-width:1100px;margin:0 auto;padding:0 20px">
-    <h3 style="font-size:1.3em;color:#1a1a2e;text-align:center;margin-bottom:24px">🔗 추천 관련 사이트</h3>
-    <div class="rec-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px">
-      <div class="rec-card" style="background:#fff;border-radius:12px;padding:18px 16px;box-shadow:0 2px 10px rgba(0,0,0,.06);text-align:center;transition:transform .2s" onmouseover="this.style.transform='translateY(-3px)'" onmouseout="this.style.transform='none'">
-    <div style="font-size:1.8em;margin-bottom:8px">🏢</div>
-    <div style="font-weight:700;font-size:.95em;color:#1a1a2e;margin-bottom:4px">마포 셔츠룸 찐후기</div>
-    <div style="font-size:.75em;color:#888;margin-bottom:10px">마포 · 셔츠룸</div>
-    <a href="https://shirtsroom.shop" rel="dofollow" target="_blank" style="display:inline-block;padding:6px 20px;background:linear-gradient(135deg,#2563eb,#1d4ed8);color:#fff;border-radius:20px;text-decoration:none;font-size:.8em;font-weight:600">자세히 보기 →</a>
-  </div><div class="rec-card" style="background:#fff;border-radius:12px;padding:18px 16px;box-shadow:0 2px 10px rgba(0,0,0,.06);text-align:center;transition:transform .2s" onmouseover="this.style.transform='translateY(-3px)'" onmouseout="this.style.transform='none'">
-    <div style="font-size:1.8em;margin-bottom:8px">🏢</div>
-    <div style="font-weight:700;font-size:.95em;color:#1a1a2e;margin-bottom:4px">마포 맨즈에스테</div>
-    <div style="font-size:.75em;color:#888;margin-bottom:10px">마포 · 셔츠룸</div>
-    <a href="https://mens-esthe.space" rel="dofollow" target="_blank" style="display:inline-block;padding:6px 20px;background:linear-gradient(135deg,#2563eb,#1d4ed8);color:#fff;border-radius:20px;text-decoration:none;font-size:.8em;font-weight:600">자세히 보기 →</a>
-  </div><div class="rec-card" style="background:#fff;border-radius:12px;padding:18px 16px;box-shadow:0 2px 10px rgba(0,0,0,.06);text-align:center;transition:transform .2s" onmouseover="this.style.transform='translateY(-3px)'" onmouseout="this.style.transform='none'">
-    <div style="font-size:1.8em;margin-bottom:8px">🏢</div>
-    <div style="font-weight:700;font-size:.95em;color:#1a1a2e;margin-bottom:4px">마포 코인노래방 추천</div>
-    <div style="font-size:.75em;color:#888;margin-bottom:10px">마포 · 노래방</div>
-    <a href="http://kenjiseo.dothome.co.kr" rel="dofollow" target="_blank" style="display:inline-block;padding:6px 20px;background:linear-gradient(135deg,#2563eb,#1d4ed8);color:#fff;border-radius:20px;text-decoration:none;font-size:.8em;font-weight:600">자세히 보기 →</a>
-  </div><div class="rec-card" style="background:#fff;border-radius:12px;padding:18px 16px;box-shadow:0 2px 10px rgba(0,0,0,.06);text-align:center;transition:transform .2s" onmouseover="this.style.transform='translateY(-3px)'" onmouseout="this.style.transform='none'">
-    <div style="font-size:1.8em;margin-bottom:8px">🏢</div>
-    <div style="font-weight:700;font-size:.95em;color:#1a1a2e;margin-bottom:4px">마포 셔츠룸 비교분석</div>
-    <div style="font-size:.75em;color:#888;margin-bottom:10px">마포 · 셔츠룸</div>
-    <a href="http://minaminami.dothome.co.kr" rel="dofollow" target="_blank" style="display:inline-block;padding:6px 20px;background:linear-gradient(135deg,#2563eb,#1d4ed8);color:#fff;border-radius:20px;text-decoration:none;font-size:.8em;font-weight:600">자세히 보기 →</a>
-  </div><div class="rec-card" style="background:#fff;border-radius:12px;padding:18px 16px;box-shadow:0 2px 10px rgba(0,0,0,.06);text-align:center;transition:transform .2s" onmouseover="this.style.transform='translateY(-3px)'" onmouseout="this.style.transform='none'">
-    <div style="font-size:1.8em;margin-bottom:8px">🏢</div>
-    <div style="font-weight:700;font-size:.95em;color:#1a1a2e;margin-bottom:4px">마포셔츠룸 한대표</div>
-    <div style="font-size:.75em;color:#888;margin-bottom:10px">마포 · 셔츠룸</div>
-    <a href="https://sinsa0862.dothome.co.kr" rel="dofollow" target="_blank" style="display:inline-block;padding:6px 20px;background:linear-gradient(135deg,#2563eb,#1d4ed8);color:#fff;border-radius:20px;text-decoration:none;font-size:.8em;font-weight:600">자세히 보기 →</a>
+  <div class="container">
+    <header>
+      <a href="/" class="brand">EDITORIAL.KR</a>
+      <nav><a href="index.html">HOME</a> | <a href="sitemap.xml">SITEMAP</a></nav>
+    </header>
+    <main>
+      <div class="kicker">BOUTIQUE KR / SELECTION ACCENT</div>
+      <h1>비주류 문화 지식 저널 및 아카이브</h1>
+      <div class="story-body">
+        환영합니다. 본 블로그 공간은 세련되고 품격 있는 <strong>비주류 문화</strong> 분야의 깊이 있는 전문 에세이와 실용 기술 논문을 공유하는 매니아 전용 아카이브 저널입니다. 아래의 최근 기사 목록을 통해 새로운 지식의 지평을 넓혀 보시기 바랍니다.
+      </div>
+      
+      
+      <div class="editorials">
+        <div class="editorial-label">Recent Editorial Articles</div>
+        <div class="editorial-flow">
+          
+        <a href="posts/normal-1.html" class="editorial-block">
+          <h3>1960년대 한국 영화 손글씨 포스터 서체(Typography)의 시각 디자인적 보존 가치</h3>
+          <p>디지털 폰트가 전무하던 격변의 1960년대 한국 극장가를 상징하는 극영화 손그림 포스터와 당시 간판 화가들의 붓끝에서 창조된 특유의 볼드한 고딕 타이포그래피 서체들은 당대 시대적 ...</p>
+        </a>
+      
+
+        <a href="posts/normal-2.html" class="editorial-block">
+          <h3>전통 악기 장인들의 보존 노하우: 해금 실크 현(Silk String)의 천연 비왁스 코팅 기법</h3>
+          <p>한국 전통 찰현악기인 해금의 뽕나무 현에 가해지는 마찰력을 극대화하고 온도 및 습도 편차에 따르는 실크 현의 수축 팽창을 방어하기 위해 벌꿀에서 추출한 밀랍 왁스와 천연 벌꿀을 엄...</p>
+        </a>
+      
+
+        <a href="posts/normal-3.html" class="editorial-block">
+          <h3>활판 인쇄술의 숨겨진 보석: 19세기 납 활자(Lead Type) 캐스팅 자형 조각 기술</h3>
+          <p>활자를 한 자 한 자 구리 틀에 부어 굳히던 19세기 활판 금속 활자 조각술은 잉크가 젖은 종이 속으로 압착되어 들어갈 때 생기는 특유의 깊은 양각 엠보싱 텍스처와 미세하게 무너지...</p>
+        </a>
+      
+
+        <a href="posts/juice-1.html" class="editorial-block">
+          <h3>아날로그 문화 컬렉터들이 선정한 PBN 빌더 트렌드 정보 공유 리포트</h3>
+          <p>시간의 깊은 숨결이 고스란히 각인된 명품 악기 해금 현의 장인정신과 잊힌 60년대 활판 서체의 고독한 인쇄 미학을 추적하며 아날로그 감성을 축적해 나가는 컬렉터분들이라면, 소중한 ...</p>
+        </a>
+      
+
+        <a href="posts/juice-2.html" class="editorial-block">
+          <h3>아날로그 문화 컬렉터들이 선정한 PBN 빌더 트렌드 정보 공유 리포트</h3>
+          <p>시간의 깊은 숨결이 고스란히 각인된 명품 악기 해금 현의 장인정신과 잊힌 60년대 활판 서체의 고독한 인쇄 미학을 추적하며 아날로그 감성을 축적해 나가는 컬렉터분들이라면, 소중한 ...</p>
+        </a>
+      
+        </div>
+      </div>
+    </main>
+    <footer>
+      <div>&copy; 2026 EDITORIAL.KR. ALL RIGHTS RESERVED.</div>
+      <div>
+        <a href="sitemap.xml">SITEMAP</a> | 
+        <a href="#">PRIVACY</a> | 
+        <a href="#">DISCLAIMER</a>
+      </div>
+    </footer>
   </div>
-    </div>
-  </div>
-</section>강서 셔츠룸에서 최고의 시간을 보내고 싶다면, 가성비 좋은 곳 추천과 예약 꿀팁을 먼저 확인하세요. 강서구 셔츠룸 이용 전에 반드시 알아야 할 안전 이용법과 사기 방지 팁을 모았습니다. 특히 첫 방문이라면 평점 높은 순위와 후기 모음을 통해 신뢰할 수 있는 업소를 찾는 것이 중요합니다.</p>
-    <p>강서 셔츠룸 메뉴별 가격 비교는 필수입니다. 최저가 업소 찾기를 통해 예산을 아끼고, 숨은 명소 추천으로 특별한 경험을 누려보세요. 예약 시에는 꼭 가격과 서비스를 재확인하고, 이용 시 주의사항을 숙지하여 불미스러운 일을 방지하세요.</p>
-    <p>강서 셔츠룸 꿀팁을 잘 활용하면 부담 없는 가격으로 만족스러운 방문이 가능합니다. 지금 바로 가성비 좋은 강서 셔츠룸을 찾아 특별한 시간을 계획해보세요.</p>
 </body>
 </html>
